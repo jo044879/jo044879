@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Naeun Cho 👋
+# Chonaeun Repository
 
 **Backend developer who switched from business administration to computer science**<br/>
 I like figuring out what the real problem is, and then building the server that solves it.
@@ -53,9 +53,3 @@ I like figuring out what the real problem is, and then building the server that 
 | 🎮 [**High Strokes**](https://github.com/jo044879/SW_Contest) | 3D story-driven jump game · [Demo video](https://www.youtube.com/watch?v=8GheopXCb0E)<br/>**First Place, Game Category, HGU SW Festival** | Unity, C# |
 | 🛍 [**Wishmoa**](https://github.com/jo044879/wishmoa_Back) | One screenshot, and AI finds the product and files it into a single wishlist<br/>LIKELION Ideathon | Planning (70%) |
 
----
-
-### 🏅 Awards
-
-- 🥇 2026 HGU SW Festival, First Place in the Game Category (High Strokes)
-- 🎖 2026 HGU SW Festival, Honorable Mention (Campus Match)
