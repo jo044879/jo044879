@@ -49,7 +49,7 @@ I like figuring out what the real problem is, and then building the server that 
 |---|---|---|
 | 🏠 [**Ctrl+AI**](https://github.com/jo044879/upstage_project) | Upload the three documents for a multi-unit housing *jeonse* (lease deposit) contract and get back risk signals with the evidence behind them. All 15 test cases matched the expected verdict.<br/>Daegu·Ulsan·Gyeongbuk x Upstage 2026 Hackathon · [Live demo](https://upstageproject.vercel.app) | Team of 4<br/>Upstage Studio, Node.js, Vercel |
 | 🍎 [**HipApple**](https://github.com/jo044879/HipApple_Backend) | Smart-farming platform that recommends the best time for apple growers to ship, using wholesale market auction data and price forecasting | Backend (60%)<br/>Spring Boot, JPA, JWT, OAuth 2.0, FastAPI |
-| 🏆 [**Campus Match**](https://github.com/jo044879/Campus_Match_Back) | Platform that connects university sports clubs across campuses and keeps a record of their matches<br/>LIKELION Holiday Hackathon · **Honorable Mention, HGU SW Festival** | Backend (40%)<br/>Spring Boot, Java, Google Login |
-| 🎮 [**High Strokes**](https://github.com/jo044879/SW_Contest) | 3D story-driven jump game · [Demo video](https://www.youtube.com/watch?v=8GheopXCb0E)<br/>**First Place, Game Category, HGU SW Festival** | Unity, C# |
+| 🏆 [**Campus Match**](https://github.com/jo044879/Campus_Match_Back) | Platform that connects university sports clubs across campuses and keeps a record of their matches<br/>LIKELION Holiday Hackathon | Backend (40%)<br/>Spring Boot, Java, Google Login |
+| 🎮 [**High Strokes**](https://github.com/jo044879/SW_Contest) | 3D story-driven jump game · [Demo video](https://www.youtube.com/watch?v=8GheopXCb0E) | Unity, C# |
 | 🛍 [**Wishmoa**](https://github.com/jo044879/wishmoa_Back) | One screenshot, and AI finds the product and files it into a single wishlist<br/>LIKELION Ideathon | Planning (70%) |
 
